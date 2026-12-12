@@ -1,3 +1,4 @@
+import hashlib
 import os
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
@@ -15,10 +16,19 @@ app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="stat
 from jinja2 import Environment, FileSystemLoader
 jinja_env = Environment(loader=FileSystemLoader(str(BASE_DIR / "templates")))
 
+def asset_version() -> str:
+    """Short hash of the CSS and JS, so browsers fetch new files after each change."""
+    digest = hashlib.sha256()
+    for name in ("css/style.css", "js/script.js"):
+        digest.update((BASE_DIR / "static" / name).read_bytes())
+    return digest.hexdigest()[:10]
+
+ASSET_VERSION = asset_version()
+
 @app.get("/", response_class=HTMLResponse)
 async def index(request: Request):
     template = jinja_env.get_template("index.html")
-    return HTMLResponse(content=template.render(request=request))
+    return HTMLResponse(content=template.render(request=request, asset_version=ASSET_VERSION))
 
 @app.get("/health")
 async def health():

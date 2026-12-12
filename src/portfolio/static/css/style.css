@@ -250,6 +250,13 @@ button:focus-visible {
 }
 
 /* Hero */
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 2.5rem;
+}
+
 .hero {
   background: var(--ink);
   color: var(--paper);
