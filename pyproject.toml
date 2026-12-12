@@ -2,7 +2,6 @@
 name = "portfolio"
 version = "0.1.0"
 description = "Personal portfolio — Nishant Jadhav · AI/ML Student · Python Developer · FastAPI + Jinja2"
-readme = "README1.md"
 authors = [
     { name = "nishant8105", email = "nishantjadhav8105@gmail.com" }
 ]
@@ -12,6 +11,3 @@ dependencies = [
     "uvicorn[standard]>=0.29.0",
     "jinja2>=3.1.0",
 ]
-
-[project.scripts]
-portfolio = "portfolio:main"

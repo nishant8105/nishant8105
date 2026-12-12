@@ -13,12 +13,14 @@
     content="AI &amp; Machine Learning student building ML, Deep Learning and NLP systems. Open to ML, Deep Learning and Generative AI internships.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://nishant-jadhav.onrender.com/">
-  <meta property="og:image" content="https://nishant-jadhav.onrender.com/static/images/nishant.webp">
+  <meta property="og:image" content="https://nishant-jadhav.onrender.com/static/images/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Nishant Santosh Jadhav — AI &amp; Machine Learning Portfolio">
   <meta name="twitter:description"
     content="AI &amp; Machine Learning student building ML, Deep Learning and NLP systems. Open to ML, Deep Learning and Generative AI internships.">
-  <meta name="twitter:image" content="https://nishant-jadhav.onrender.com/static/images/nishant.webp">
+  <meta name="twitter:image" content="https://nishant-jadhav.onrender.com/static/images/og-cover.jpg">
   <link rel="canonical" href="https://nishant-jadhav.onrender.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,7 +122,6 @@
               loading="eager" decoding="async">
           </div>
           <figcaption class="portrait-caption mono">
-            <span>PORTRAIT // 01</span>
             <span>B.E. AI &amp; ML '28</span>
           </figcaption>
         </figure>
@@ -131,11 +132,7 @@
     <section id="projects" class="section" aria-labelledby="projects-heading">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-kicker mono">01 // SELECTED WORK</span>
-            <h2 id="projects-heading">Projects</h2>
-          </div>
-          <span class="section-sub mono">ML · DEEP LEARNING · NLP · ANALYTICS</span>
+          <h2 id="projects-heading">Projects</h2>
         </div>
 
         <div class="projects-grid">
@@ -143,7 +140,7 @@
           <article class="project-card project-featured" aria-labelledby="proj-resume-title">
             <div class="project-top">
               <div class="project-meta">
-                <span class="badge badge-accent mono">FEATURED // 01</span>
+                <span class="badge badge-accent mono">FEATURED</span>
                 <span class="mono muted-text">NLP · TRANSFORMER BENCHMARKING</span>
               </div>
               <a href="https://github.com/nishant8105/AI-Resume-Parser" class="btn-sm" target="_blank" rel="noopener">
@@ -164,20 +161,65 @@
               <ul class="project-points">
                 <li>Parses PDF and DOCX resumes; spaCy NER plus regex extraction of 100+ skills; classifies into 24 job
                   categories</li>
-                <li>Benchmarked 7 models. DistilBERT: 79.9% accuracy, 73.1% macro F1. Logistic Regression baseline:
-                  66.0% accuracy</li>
+                <li>Benchmarked 7 models across 24 job categories; DistilBERT reached 73.1% macro F1</li>
                 <li>Hybrid candidate ranking (skill overlap + TF-IDF cosine similarity, adaptive weighting)</li>
                 <li>Feature importance, t-SNE and attention heatmaps; Streamlit app</li>
               </ul>
 
-              <aside class="benchmark-box" aria-label="Benchmark highlights">
-                <span class="mono muted-text">KEY RESULT</span>
-                <div class="benchmark-stat">79.9% Accuracy</div>
-                <div class="benchmark-detail">
-                  DistilBERT: 73.1% macro F1 across 7 benchmarked models and 24 job categories (vs. 66.0% Logistic
-                  Regression baseline).
-                </div>
-              </aside>
+              <figure class="accuracy-chart" role="group" aria-labelledby="accuracy-chart-title">
+                <figcaption id="accuracy-chart-title" class="chart-title">Test accuracy, 24 categories</figcaption>
+                <ul class="chart-rows">
+                  <li class="chart-row">
+                    <span class="chart-label">DistilBERT</span>
+                    <span class="chart-track" aria-hidden="true">
+                      <span class="chart-fill chart-fill-accent" style="width: 79.9%;"></span>
+                    </span>
+                    <span class="chart-value mono">79.9%</span>
+                  </li>
+                  <li class="chart-row">
+                    <span class="chart-label">BERT</span>
+                    <span class="chart-track" aria-hidden="true">
+                      <span class="chart-fill" style="width: 79.3%;"></span>
+                    </span>
+                    <span class="chart-value mono">79.3%</span>
+                  </li>
+                  <li class="chart-row">
+                    <span class="chart-label">RoBERTa</span>
+                    <span class="chart-track" aria-hidden="true">
+                      <span class="chart-fill" style="width: 77.5%;"></span>
+                    </span>
+                    <span class="chart-value mono">77.5%</span>
+                  </li>
+                  <li class="chart-row">
+                    <span class="chart-label">Logistic Regression</span>
+                    <span class="chart-track" aria-hidden="true">
+                      <span class="chart-fill" style="width: 66.0%;"></span>
+                    </span>
+                    <span class="chart-value mono">66.0%</span>
+                  </li>
+                  <li class="chart-row">
+                    <span class="chart-label">Naive Bayes</span>
+                    <span class="chart-track" aria-hidden="true">
+                      <span class="chart-fill" style="width: 55.5%;"></span>
+                    </span>
+                    <span class="chart-value mono">55.5%</span>
+                  </li>
+                  <li class="chart-row">
+                    <span class="chart-label">Word2Vec + LSTM</span>
+                    <span class="chart-track" aria-hidden="true">
+                      <span class="chart-fill" style="width: 27.2%;"></span>
+                    </span>
+                    <span class="chart-value mono">27.2%</span>
+                  </li>
+                  <li class="chart-row">
+                    <span class="chart-label">Word2Vec + GRU</span>
+                    <span class="chart-track" aria-hidden="true">
+                      <span class="chart-fill" style="width: 24.4%;"></span>
+                    </span>
+                    <span class="chart-value mono">24.4%</span>
+                  </li>
+                </ul>
+              </figure>
             </div>
 
             <ul class="tag-list" aria-label="Technologies used">
@@ -196,7 +238,7 @@
           <article id="project-apl" class="project-card" aria-labelledby="proj-apl-title">
             <div class="project-top">
               <div class="project-meta">
-                <span class="mono">02 // INTERNSHIP PROJECT</span>
+                <span class="mono">INTERNSHIP PROJECT</span>
                 <span class="badge mono">Unified Mentor</span>
               </div>
               <a href="https://github.com/nishant8105/APL_Logistics_Project" class="btn-sm" target="_blank"
@@ -215,8 +257,8 @@
             <ul class="project-points">
               <li>Analysed 170,000+ supply chain orders; about 57% of delivered orders were late; shipping mode was the
                 main driver</li>
-              <li>Leakage-free Logistic Regression and Random Forest models, ROC-AUC 0.75, compared with a shipping-mode
-                rule baseline</li>
+              <li>Leakage-free Logistic Regression and Random Forest models. The models only slightly beat a simple
+                shipping-mode rule (ROC-AUC 0.75 vs 0.74).</li>
               <li>Streamlit dashboard with KPIs, filters, heatmaps and delay-risk prediction</li>
             </ul>
 
@@ -232,7 +274,7 @@
           <article id="project-nassau" class="project-card" aria-labelledby="proj-nassau-title">
             <div class="project-top">
               <div class="project-meta">
-                <span class="mono">03 // INTERNSHIP PROJECT</span>
+                <span class="mono">INTERNSHIP PROJECT</span>
                 <span class="badge mono">Unified Mentor</span>
               </div>
               <a href="https://github.com/nishant8105/Nassau-Candy" class="btn-sm" target="_blank" rel="noopener">
@@ -307,11 +349,7 @@
     <section id="experience" class="section" aria-labelledby="experience-heading">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-kicker mono">02 // EXPERIENCE</span>
-            <h2 id="experience-heading">Experience</h2>
-          </div>
-          <span class="section-sub mono">INTERNSHIPS &amp; SIMULATIONS</span>
+          <h2 id="experience-heading">Experience</h2>
         </div>
 
         <div class="bordered-list">
@@ -373,11 +411,7 @@
     <section id="skills" class="section" aria-labelledby="skills-heading">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-kicker mono">03 // CAPABILITIES</span>
-            <h2 id="skills-heading">Skills</h2>
-          </div>
-          <span class="section-sub mono">TECHNICAL STACK</span>
+          <h2 id="skills-heading">Skills</h2>
         </div>
 
         <div class="skills-grid">
@@ -454,11 +488,7 @@
     <section id="education" class="section" aria-labelledby="education-heading">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-kicker mono">04 // ACADEMIC</span>
-            <h2 id="education-heading">Education</h2>
-          </div>
-          <span class="section-sub mono">DEGREE &amp; CREDENTIALS</span>
+          <h2 id="education-heading">Education</h2>
         </div>
 
         <div class="bordered-list">
@@ -493,20 +523,14 @@
     <section id="contact" class="section section-last" aria-labelledby="contact-heading">
       <div class="container">
         <div class="section-header">
-          <div>
-            <span class="section-kicker mono">05 // CONNECT</span>
-            <h2 id="contact-heading">Contact</h2>
-          </div>
-          <span class="section-sub mono">DIRECT INQUIRIES</span>
+          <h2 id="contact-heading">Contact</h2>
         </div>
 
         <div class="contact-grid">
           <div class="contact-email-card">
             <div>
-              <span class="mono muted-text">EMAIL</span>
-              <a href="mailto:nishantjadhav8105@gmail.com" class="email-link">
-                nishantjadhav8105@gmail.com
-              </a>
+              <span class="mono muted-text contact-label">EMAIL</span>
+              <a href="mailto:nishantjadhav8105@gmail.com" class="email-link">nishantjadhav8105<wbr>@gmail.com</a>
             </div>
             <p class="muted-text">
               Open to ML, Deep Learning and Generative AI internships. Based in Pusad, Maharashtra, India.
