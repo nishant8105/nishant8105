@@ -38,13 +38,13 @@ async def health():
 async def sitemap():
     content = """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nishant-jadhav.onrender.com/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://nishant8105.onrender.com/</loc><lastmod>2026-12-12</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
 </urlset>"""
     return Response(content=content, media_type="application/xml")
 
 @app.get("/robots.txt")
 async def robots():
-    content = "User-agent: *\nAllow: /\nSitemap: https://nishant-jadhav.onrender.com/sitemap.xml\n"
+    content = "User-agent: *\nAllow: /\nSitemap: https://nishant8105.onrender.com/sitemap.xml\n"
     return Response(content=content, media_type="text/plain")
 
 if __name__ == "__main__":
