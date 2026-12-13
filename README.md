@@ -5,7 +5,7 @@ Third-year Artificial Intelligence & Machine Learning student in Pusad, India. I
 **Open to Machine Learning, Deep Learning and Generative AI internships.**
 
 [LinkedIn](https://linkedin.com/in/nishant-jadhav-ba9729327) · [Kaggle](https://kaggle.com/nishant8105) · [Email](mailto:nishantjadhav8105@gmail.com)
-<!-- Add once the site is live: · [Portfolio](https://nishant-jadhav.onrender.com/) -->
+· [Portfolio](https://nishant8105.onrender.com/)
 
 ## Selected work
 
